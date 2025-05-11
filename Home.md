@@ -1,4 +1,11 @@
-# Installing OS
+# Pybox
+---
+
+## Download project
+
+---
+
+## Installing OS
 
 1. While holding down the `boot` button connect the card to the computer via the USB cable
 2. Once the new partition called `RPI-RP2` appears, copy the file `adafruit-circuitpython-waveshare_rp2040_zero-en_US-9.2.7.uf2` into it
