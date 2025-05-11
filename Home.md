@@ -2,7 +2,7 @@
 ---
 
 ## Download project
-Download this [file](https://github.com/franeum/naba-pybox/archive/refs/heads/main.zip) and decompress it 
+Download this [zip file](https://github.com/franeum/naba-pybox/archive/refs/heads/main.zip) and decompress it 
 
 ## Installing OS
 
